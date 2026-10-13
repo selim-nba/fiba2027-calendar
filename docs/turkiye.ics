@@ -88,19 +88,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fiba2027-127140@selim-nba
-DTSTART:20261126T000000Z
-DTEND:20261126T021500Z
+DTSTART:20261126T190000Z
+DTEND:20261126T211500Z
 SUMMARY:🏀 🇮🇹 İtalya - 🇹🇷 Türkiye · Grup J
-DESCRIPTION:FIBA 2027 Türkiye A Milli Takımı maçları: Avrupa Elemeleri + Dünya Kupası (otomatik güncellenir)\nTur: 2. Tur\nGrup: J\nMaç: 🇮🇹 İtalya - 🇹🇷 Türkiye\nBaşlangıç (İstanbul): 03:00\nFIBA: https://www.fiba.basketball/en/games/127140
+DESCRIPTION:FIBA 2027 Türkiye A Milli Takımı maçları: Avrupa Elemeleri + Dünya Kupası (otomatik güncellenir)\nTur: 2. Tur\nGrup: J\nMaç: 🇮🇹 İtalya - 🇹🇷 Türkiye\nSalon: Palaeur\nŞehir: Rome\nBaşlangıç (yerel): 20:00 (Europe/Rome)\nBaşlangıç (İstanbul): 22:00\nFIBA: https://www.fiba.basketball/en/games/127140
+LOCATION:Palaeur\, Rome
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fiba2027-127150@selim-nba
-DTSTART:20261129T000000Z
-DTEND:20261129T021500Z
+DTSTART:20261129T160000Z
+DTEND:20261129T181500Z
 SUMMARY:🏀 🇹🇷 Türkiye - 🇮🇸 İzlanda · Grup J
-DESCRIPTION:FIBA 2027 Türkiye A Milli Takımı maçları: Avrupa Elemeleri + Dünya Kupası (otomatik güncellenir)\nTur: 2. Tur\nGrup: J\nMaç: 🇹🇷 Türkiye - 🇮🇸 İzlanda\nBaşlangıç (İstanbul): 03:00\nFIBA: https://www.fiba.basketball/en/games/127150
+DESCRIPTION:FIBA 2027 Türkiye A Milli Takımı maçları: Avrupa Elemeleri + Dünya Kupası (otomatik güncellenir)\nTur: 2. Tur\nGrup: J\nMaç: 🇹🇷 Türkiye - 🇮🇸 İzlanda\nSalon: Turkcell Basketball Development Centre\nŞehir: Istanbul\nBaşlangıç (yerel): 19:00 (Europe/Istanbul)\nBaşlangıç (İstanbul): 19:00\nFIBA: https://www.fiba.basketball/en/games/127150
+LOCATION:Turkcell Basketball Development Centre\, Istanbul
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
