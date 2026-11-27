@@ -90,8 +90,8 @@ BEGIN:VEVENT
 UID:fiba2027-127140@selim-nba
 DTSTART:20261126T190000Z
 DTEND:20261126T211500Z
-SUMMARY:🏀 🇮🇹 İtalya - 🇹🇷 Türkiye · Grup J
-DESCRIPTION:FIBA 2027 Türkiye A Milli Takımı maçları: Avrupa Elemeleri + Dünya Kupası (otomatik güncellenir)\nTur: 2. Tur\nGrup: J\nMaç: 🇮🇹 İtalya - 🇹🇷 Türkiye\nSalon: Palaeur\nŞehir: Rome\nBaşlangıç (yerel): 20:00 (Europe/Rome)\nBaşlangıç (İstanbul): 22:00\nFIBA: https://www.fiba.basketball/en/games/127140
+SUMMARY:🏀 🇮🇹 İtalya - 🇹🇷 Türkiye · Grup J  86-72
+DESCRIPTION:FIBA 2027 Türkiye A Milli Takımı maçları: Avrupa Elemeleri + Dünya Kupası (otomatik güncellenir)\nTur: 2. Tur\nGrup: J\nMaç: 🇮🇹 İtalya - 🇹🇷 Türkiye  86-72 (oynandı)\nSalon: Palaeur\nŞehir: Rome\nBaşlangıç (yerel): 20:00 (Europe/Rome)\nBaşlangıç (İstanbul): 22:00\nFIBA: https://www.fiba.basketball/en/games/127140
 LOCATION:Palaeur\, Rome
 STATUS:CONFIRMED
 TRANSP:OPAQUE
