@@ -100,8 +100,8 @@ BEGIN:VEVENT
 UID:fiba2027-127150@selim-nba
 DTSTART:20261129T160000Z
 DTEND:20261129T181500Z
-SUMMARY:🏀 🇹🇷 Türkiye - 🇮🇸 İzlanda · Grup J
-DESCRIPTION:FIBA 2027 Türkiye A Milli Takımı maçları: Avrupa Elemeleri + Dünya Kupası (otomatik güncellenir)\nTur: 2. Tur\nGrup: J\nMaç: 🇹🇷 Türkiye - 🇮🇸 İzlanda\nSalon: Turkcell Basketball Development Centre\nŞehir: Istanbul\nBaşlangıç (yerel): 19:00 (Europe/Istanbul)\nBaşlangıç (İstanbul): 19:00\nFIBA: https://www.fiba.basketball/en/games/127150
+SUMMARY:🏀 🇹🇷 Türkiye - 🇮🇸 İzlanda · Grup J  101-83
+DESCRIPTION:FIBA 2027 Türkiye A Milli Takımı maçları: Avrupa Elemeleri + Dünya Kupası (otomatik güncellenir)\nTur: 2. Tur\nGrup: J\nMaç: 🇹🇷 Türkiye - 🇮🇸 İzlanda  101-83 (oynandı)\nSalon: Turkcell Basketball Development Centre\nŞehir: Istanbul\nBaşlangıç (yerel): 19:00 (Europe/Istanbul)\nBaşlangıç (İstanbul): 19:00\nFIBA: https://www.fiba.basketball/en/games/127150
 LOCATION:Turkcell Basketball Development Centre\, Istanbul
 STATUS:CONFIRMED
 TRANSP:OPAQUE
